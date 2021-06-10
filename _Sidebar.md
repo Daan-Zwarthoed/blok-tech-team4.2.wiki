@@ -8,14 +8,11 @@
 ## Configuration
 * [Coding standards](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
 * [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linters)
-* [Build Tool](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
+* [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
-* [File order](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/file-order)
+* [File system](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/file-system)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
-
-## Server-side
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
-* [Database structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/database)
 
 ## Who did what?
 * [Taak verdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling)

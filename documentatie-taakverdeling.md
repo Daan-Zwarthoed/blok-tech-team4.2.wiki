@@ -2,7 +2,7 @@
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
 * [Coding standards](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
-* Layout git aanmaken
+* Layout git wiki aanmaken
 
 ## Maylinn
 * [Concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept)

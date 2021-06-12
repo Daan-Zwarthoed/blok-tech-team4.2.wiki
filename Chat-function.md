@@ -18,16 +18,22 @@ De lijst met geladen users hebben een profielfoto. Als die foto niet bestaat of 
 Wat de chat self doet zodra je daarop land is kijkt naar de gebruiker zelf (haalt hij weer uit de url) en de andere user. Hij kijkt dan in de backend of er al een gesprek tussen hun 2 bestaat en als dat niet zo is maakt hij een object daarvoor aan. Als dat wel zo is haalt hij de messages van dat gesprek op die in de backend zijn opgeslagen. Dan renderd hij de pagina.
 
 #### Frontend
-Zodra je naar de chatself pagina gaat join je een room. De key daarvan is de naam van beide users in alfabetische volgorde. Ik kon zelf geen betere manier bedenken in de korte tijd, maar als ik meer tijd had was dit iets wat ik had geprobeerd te veranderen. Bij een bericht sturen wordt duidelijk waarom dit belangrijk is.
+Zodra je naar de chatself pagina gaat join je een socket.io room. De key daarvan is de naam van beide users in alfabetische volgorde. Ik kon zelf geen betere manier bedenken in de korte tijd, maar als ik meer tijd had was dit iets wat ik had geprobeerd te veranderen. Bij een bericht sturen wordt duidelijk waarom dit belangrijk is.
 
 ### Chat bericht sturen
 #### Backend
-Als je javascript uit staat stuurt hij je naar de chat/chatMessageReceived/user.id pagina. Die wordt dan doorgestuurd naar een functie in de backend socket. In die backend socket functie wordt de message toegevoegd aan de messages van dat gesprek en wordt de message naar de room die we eerder hadden aangemaakt gestuurd. Hierdoor hoeft de andere gebruiker niet te refreshen om het bericht te zien. Daarna wordt je weer teruggestuurd naar de chatself pagina
+Als je javascript uit staat stuurt hij je naar de chat/chatMessageReceived/user.id pagina. Die stuurt dan een functie naar de socket.io om het bericht aan de database toe te voegen en het bericht naar de client-side te sturen in de room die je hierboven joinde. Hierdoor hoeft de andere gebruiker niet te refreshen om het bericht te zien. Daarna wordt je weer teruggestuurd naar de chatself pagina.
 
 #### Frontend
-De client-side javascript zorgt ervoor dat de hele omweg naar chatmessagereceived wordt overgeslagen. Hij prevent dat en stuurt gewoon meteen een message met socket.io om de backend socket functie te activeren. Hierdoor wordt de pagina niet gerefreshed. Als de gebruiker ook zijn javascript heeft uitstaan moet hij elke keer refreshen als hij wil kijken of er een nieuw bericht is binnengekomen.
+De client-side javascript zorgt ervoor dat de hele omweg naar de chatmessagereceived pagina wordt overgeslagen. Hij prevent dat en activeert gewoon meteen de functie in socket.io waar ik het net over had. Hierdoor wordt de pagina niet gerefreshed.
 
 ## Moeilijkheden?
-De grootste moeilijkheid die ik had was het progressive enhancment deel. 
+De grootste moeilijkheid die ik had was het progressive enhancment deel. Ik had namelijk nog nooit met socket.io gewerkt en een bericht sturen van de client-side en dan naar de server-side en weer terug naar de client-side was verrasend makkelijk. Alleen toen kwam het probleem, wat als iemand zijn javascript heeft uitstaan. Dan moet het bericht van de server-side naar de server-side naar de client-side gaan. Hier had ik erg veel moeite mee, omdat er online niet echt een oplossing voor was dus ik moest hier zelf wat op bedenken. Uiteindelijk is dat wel gelukt. Als user 1 zijn javascript uit heeft staan zal user 2 daar niks van merken. Het enige verschil als je je javascript uit hebt staan voor de user is dat je elke keer moet refreshen als je wilt checken of je een bericht hebt binnen gekregen.
 
-## Wat heb ik niet gemaakt?
+## Wat heb ik niet gemaakt, maar had ik kunnen doen met meer tijd/skills?
+* Encryption<br>
+Het eerste is dat de berichten die de user stuurt niet geyncript zijn. Het letterlijke bericht wordt gewoon in de database opgeslagen.
+* Betere gespreks key<br>
+Ik heb nu voor een gesprek een key met allebei de namen in alfabetische volgorde. Dat is voor nu wel goed, maar als er 2000 mensen op je app zitten is dat lang niet secure genoeg.
+
+

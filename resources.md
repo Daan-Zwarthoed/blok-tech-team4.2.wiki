@@ -1,5 +1,7 @@
 Heroku. (2021). Geraadpleegd op 12 juni 2021, van https://dashboard.heroku.com/
 
+Mongoose ODM v5.12.13. (z.d.). Geraadpleegd op 12 juni 2021, van https://mongoosejs.com/
+
 Nunjucks. (z.d.). Geraadpleegd op 12 juni 2021, van https://mozilla.github.io/nunjucks/
 
 Sass: Syntactically Awesome Style Sheets. (2006). Geraadpleegd op 12 juni 2021, van https://sass-lang.com/

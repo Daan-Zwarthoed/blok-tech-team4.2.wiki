@@ -49,8 +49,8 @@ Zoals je hierboven kan zien moet ik dan van de server-side iets naar de client-s
 
 ## Wat heb ik niet gemaakt, maar had ik kunnen doen met meer tijd/skills?
 * Encryption<br>
-Het eerste is dat de berichten die de user stuurt niet geyncript zijn. Het letterlijke bericht wordt gewoon in de database opgeslagen.
+Het eerste is dat de berichten die de user stuurt niet geyncript zijn. Het letterlijke bericht wordt gewoon in de database opgeslagen. Dit is natuurlijk voor een echte app totaal niet acceptabel, maar ik heb geen idee hoe dit moest dus dat had teveel tijd gekost voor dit project.
 * Betere gespreks key<br>
-Ik heb nu voor een gesprek een key met allebei de namen in alfabetische volgorde. Dat is voor nu wel goed, maar als er 2000 mensen op je app zitten is dat lang niet secure genoeg.
+Ik heb nu voor een gesprek een key met allebei de namen in alfabetische volgorde. Dat is voor nu wel goed, maar als er 20.000 mensen op je app zitten is dat lang niet secure genoeg.
 
 

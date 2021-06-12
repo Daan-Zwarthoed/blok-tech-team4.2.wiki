@@ -15,6 +15,8 @@ De chat list pagina is de pagina met een lijst van alle gebruikers waar jij een 
 #### Frontend
 De lijst met geladen users hebben een profielfoto. Als die foto niet bestaat of er geen foto is opgegeven wordt er een default foto neergezet.
 
+![chat list pagina](https://docs.google.com/drawings/d/e/2PACX-1vT0VFWAQi6NFwAmU64vDV0RV6wE3L6-xdoExv2b-LKDwqd-vA_dxET03EVwCar6MRKL6QGgqTI7sd8N/pub?w=302&h=536)
+
 ### Chat self
 #### Wat is de chat self pagina?
 De chat self pagina is vrij simpel, het is de chat tussen 2 gebruikers. Waarin je berichten naar elkaar kan sturen.
@@ -24,6 +26,8 @@ Wat de chat self pagina doet zodra je daarop land is kijkt naar de gebruiker zel
 
 #### Frontend
 Zodra je naar de chatself pagina gaat join je een socket.io room. De key daarvan is de naam van beide users in alfabetische volgorde. Bij een bericht sturen wordt duidelijk waarom dit belangrijk is.
+
+![chat self pagina](https://docs.google.com/drawings/d/e/2PACX-1vQJ2SKEGq-6kIgHUzVDzr_FQNuEb9tJQkhXR5S97Bxx2HQ2ZeCw2xvZmuLeSzNJodt2CHzGeKc7MuU_/pub?w=303&h=532)
 
 ### Chat bericht sturen
 #### Wat is chat bericht sturen?

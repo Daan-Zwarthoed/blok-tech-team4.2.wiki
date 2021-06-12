@@ -1,7 +1,11 @@
 ## git strategy
 
 ### Branches
-Voor het team gedeelte maken wij gebruik van wij gebruik van branches als wij ergens aan werken. Dit zorgt ervoor dat wij niet elkaars werk breken als we veranderingen maken.
+Voor het team gedeelte maken wij gebruik van branches. Dit zorgt ervoor dat wij niet elkaars werk breken als we veranderingen maken. Wij mergen dan om de tijd main in onze branch om up-to-date te zijn met wat de rest heeft gemaakt.
 
-### Commits
-Commits maken doen we zo vaak mogelijk. Met duidelijke omschrijvingen van wat wat doet in het engels.
+### Pull requests
+Pull requests maken wij elke keer zodra wij versie hebben van onze feature die zodanig weinig bugs heeft dat het op de site kan komen. Die pull request maken wij dan naar main. Aangezien dit een klein project is voelde wij niet dat het nodig was om ook nog een dev branch aan te maken.
+In de comments van de pull request schrijven we dan kort in het engels wat we gemaakt hebben. De pull request dan goedgekeurd door iemand anders en gemerged. Ook een algemene regel is dat iedereen op zijn minst even kijkt naar de pull requests van andere en dan het liefst ook even een comment achter laat.
+
+### Commits en pushes
+Commits en pushes maken doen we zo vaak mogelijk. Met duidelijke omschrijvingen van wat we hebben gemaakt in het engels. 

@@ -19,6 +19,8 @@
 
 ## Daan
 * [Chat functie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Chat-function)
+* [Header en footer](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/header-footer)
+* [Heroku](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/heroku)
 
 ## Maylinn
 

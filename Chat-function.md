@@ -2,7 +2,7 @@
 Nadat de gebruiker is gematched met een andere gebruiker komt hij op het chat scherm. Daar staan dan alle matches van die gebruiker. Hij kan er dan op eentje klikken en een berichtje sturen zoals in whatsapp. 
 
 ## Socket.io
-Voordat ik kan uitleggen wat ik heb uitgewerkt moet ik het eerst even hebben over [socket.io](https://socket.io/). Dit is een package die client-side javascript laat communiceren met de server-side javascript en weer terug. Hierdoor kan je dus van een client-side naar een andere bijvoorbeeld berichten sturen. Dit is dus de basis van een goed werkende chat functie.
+Voordat ik kan uitleggen wat ik heb uitgewerkt moet ik het eerst even hebben over [socket.io](https://socket.io/). Dit is een package die client-side javascript laat communiceren met de server-side javascript en weer terug. Hierdoor kan je dus van een client-side naar een andere client-side berichten sturen. Dit is dus de basis van een goed werkende chat functie.
 
 ## Hoe heb ik de chat functie gemaakt?
 ### Chat list

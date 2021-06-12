@@ -10,7 +10,8 @@ Voordat ik kan uitleggen wat ik heb uitgewerkt moet ik het eerst even hebben ove
 De chat list pagina is de pagina met een lijst van alle gebruikers waar jij een match mee hebt. Bij die gebruikers staat dan de profielfoto en de naam.
 
 #### Backend
- Die lijst met matches vind ik door eerst de gebruiker zelf op te zoeken met de id in de url. En dan die naar de backend sturen en opvragen wie daar een match mee heeft. Die lijst staat dan in een formulier en elke user is dan een button met een value van hun naam. Als je er op een klikt wordt je naar de chat self gestuurd
+Die lijst met matches vind ik door eerst de gebruiker zelf op te zoeken met de id in de url. En dan die naar de database sturen en opvragen wie daar een 
+match mee heeft.
 
 #### Frontend
 De lijst met geladen users hebben een profielfoto. Als die foto niet bestaat of er geen foto is opgegeven wordt er een default foto neergezet.
@@ -22,7 +23,7 @@ De lijst met geladen users hebben een profielfoto. Als die foto niet bestaat of 
 De chat self pagina is vrij simpel, het is de chat tussen 2 gebruikers. Waarin je berichten naar elkaar kan sturen.
 
 #### Backend
-Wat de chat self pagina doet zodra je daarop land is kijkt naar de gebruiker zelf (haalt hij weer uit de url) en de andere user. Hij kijkt dan in de database of er al een gesprek tussen hun 2 bestaat en als dat niet zo is maakt hij een object daarvoor aan. Als dat wel zo is haalt hij de messages van dat gesprek op die in de database zijn opgeslagen. Dan renderd hij de pagina.
+Zodra je op de chat self pagina komt kijkt de backend naar de gebruiker zelf (haalt hij weer uit de url) en de andere user. Hij kijkt dan in de database of er al een gesprek tussen hun 2 bestaat en als dat niet zo is maakt hij er een aan. Als dat wel zo is haalt hij de messages van dat gesprek op die in de database zijn opgeslagen. Dan renderd hij de pagina.
 
 #### Frontend
 Zodra je naar de chatself pagina gaat join je een socket.io room. De key daarvan is de naam van beide users in alfabetische volgorde. Bij een bericht sturen wordt duidelijk waarom dit belangrijk is.
@@ -37,7 +38,7 @@ Chat bericht sturen is bij mij het lastigste op mijn pagina aangezien het met en
 Als je javascript uit staat stuurt hij je naar de chat/chatMessageReceived/user.id pagina. Die stuurt dan een functie naar de socket.io om het bericht aan de database toe te voegen en het bericht naar de client-side te sturen in de room die je je eerder aan had toegevoegd. Hierdoor hoeft de andere gebruiker niet te herladen om het bericht te zien. Daarna wordt je weer teruggestuurd naar de chat self pagina.
 
 #### Frontend
-De client-side javascript zorgt ervoor dat de hele omweg naar de chatmessagereceived pagina wordt overgeslagen. Hij prevent dat en activeert gewoon meteen de functie in socket.io waar ik het net over had. Hierdoor wordt de pagina niet gerefreshed. Kijk hier in de graph om ongeveer visueel te zien hoe dit er dan uit ziet.
+De client-side javascript zorgt ervoor dat de hele omweg naar de chatmessagereceived pagina wordt overgeslagen. Hij prevent dat en activeert gewoon meteen de functie in socket.io waar ik het net over had. Hierdoor wordt de pagina niet gerefreshed. Hieronder heb ik geprobeerd dat zo duidelijk mogelijk neer te zetten.
 
 ![Uitleg bericht sturen met en zonder javascript](https://docs.google.com/drawings/d/e/2PACX-1vR7kniPyLymDKZVCjpRPdoqi0J9wp8RjSQQmyITcJPIiu8ycGg0Q6aKFeI2z3wBP1swgRLv7kjOMmSJ/pub?w=984&h=1076)
 

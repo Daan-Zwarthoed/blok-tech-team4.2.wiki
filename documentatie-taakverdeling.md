@@ -1,7 +1,6 @@
 ## Daan
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
-* [Coding standards](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
 * Layout git wiki aanmaken
 
 ## Maylinn
@@ -10,7 +9,7 @@
 * [Requirments](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirments)
 
 ## Milan
-* [File system](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/file-system)
+* [Coding standards and file system](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/coding-standards-and-file-system)
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 * [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linters)
 

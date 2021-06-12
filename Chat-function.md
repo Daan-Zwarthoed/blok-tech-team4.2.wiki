@@ -37,11 +37,13 @@ Chat bericht sturen is bij mij het lastigste op mijn pagina aangezien het met en
 Als je javascript uit staat stuurt hij je naar de chat/chatMessageReceived/user.id pagina. Die stuurt dan een functie naar de socket.io om het bericht aan de database toe te voegen en het bericht naar de client-side te sturen in de room die je je eerder aan had toegevoegd. Hierdoor hoeft de andere gebruiker niet te herladen om het bericht te zien. Daarna wordt je weer teruggestuurd naar de chat self pagina.
 
 #### Frontend
-De client-side javascript zorgt ervoor dat de hele omweg naar de chatmessagereceived pagina wordt overgeslagen. Hij prevent dat en activeert gewoon meteen de functie in socket.io waar ik het net over had. Hierdoor wordt de pagina niet gerefreshed.
+De client-side javascript zorgt ervoor dat de hele omweg naar de chatmessagereceived pagina wordt overgeslagen. Hij prevent dat en activeert gewoon meteen de functie in socket.io waar ik het net over had. Hierdoor wordt de pagina niet gerefreshed. Kijk hier in de graph om ongeveer visueel te zien hoe dit er dan uit ziet.
+
+![Uitleg bericht sturen met en zonder javascript](https://docs.google.com/drawings/d/e/2PACX-1vR7kniPyLymDKZVCjpRPdoqi0J9wp8RjSQQmyITcJPIiu8ycGg0Q6aKFeI2z3wBP1swgRLv7kjOMmSJ/pub?w=984&h=1076)
 
 ## Moeilijkheden?
 De grootste moeilijkheid die ik had was het progressive enhancment deel. Ik had namelijk nog nooit met socket.io gewerkt en een bericht sturen van de client-side en dan naar de server-side en weer naar een andere client-side was verrasend makkelijk. Alleen toen kwam het probleem, wat als iemand zijn javascript heeft uitstaan? <br>
-Dan moet het bericht van de server-side direct naar de client-side gaan. Hier had ik erg veel moeite mee, omdat er online niet echt een oplossing voor was dus ik moest hier zelf wat op bedenken. Uiteindelijk komt het er nu op neer dat als user 1 zijn javascript uit heeft staan zal user 2 daar niks van merken. Het enige verschil als je je javascript uit hebt staan voor de user is dat je elke keer moet refreshen als je wilt checken of je een bericht hebt binnen gekregen.
+Dan moet het bericht van de server-side direct naar de client-side gaan. Hier had ik erg veel moeite mee, omdat er online niet echt een oplossing voor was dus ik moest hier zelf wat op bedenken. Ik heb hierboven uitgewerkt wat mijn oplossing hier voor was in een grafiek. Uiteindelijk komt het er nu op neer dat als user 1 zijn javascript uit heeft staan zal user 2 daar niks van merken. Het enige verschil als je je javascript voor jou is dat jij zelf elke keer moet refreshen om te kijken of je een bericht hebt binnengekregen.
 
 ## Wat heb ik niet gemaakt, maar had ik kunnen doen met meer tijd/skills?
 * Encryption<br>

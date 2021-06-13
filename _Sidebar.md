@@ -1,7 +1,7 @@
 ## Concept
 * [Concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept)
 * [Job stories](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/story)
-* [Requirments](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirments)
+* [Requirements](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirments)
 * [Interface](https://github.com/Daan-Zwarthoed/Bblok-tech-team4.2/wiki/interface)
 * [Design](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
 

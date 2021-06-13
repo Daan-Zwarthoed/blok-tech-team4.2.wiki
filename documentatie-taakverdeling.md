@@ -7,7 +7,7 @@
 ## Maylinn
 * [Concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept)
 * [Job stories](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/story)
-* [Requirments](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirments)
+* [Requirements](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirments)
 
 ## Milan
 * [Coding standards and file system](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/coding-standards-and-file-system)

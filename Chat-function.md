@@ -32,7 +32,7 @@ Zodra je naar de chatself pagina gaat join je een socket.io room. De key daarvan
 
 ### Chat bericht sturen
 #### Wat is chat bericht sturen?
-Chat bericht sturen is bij mij het lastigste op mijn pagina aangezien het met en zonder javascript net anders gaat zoals je hier verder kan lezen.
+Chat bericht sturen is het sturen van een bericht naar de andere persoon en het opslaan in de backend. Bij mij was dit het lastigste wat ik moest doen aangezien het met en zonder javascript net anders gaat.
 
 #### Backend
 Als je javascript uit staat stuurt hij je naar de chat/chatMessageReceived/user.id pagina. Die stuurt dan een functie naar de socket.io om het bericht aan de database toe te voegen en het bericht naar de client-side te sturen in de room die je je eerder aan had toegevoegd. Hierdoor hoeft de andere gebruiker niet te herladen om het bericht te zien. Daarna wordt je weer teruggestuurd naar de chat self pagina.
@@ -43,11 +43,11 @@ De client-side javascript zorgt ervoor dat de hele omweg naar de chatmessagerece
 ![Uitleg bericht sturen met en zonder javascript](https://docs.google.com/drawings/d/e/2PACX-1vR7kniPyLymDKZVCjpRPdoqi0J9wp8RjSQQmyITcJPIiu8ycGg0Q6aKFeI2z3wBP1swgRLv7kjOMmSJ/pub?w=984&h=1076)
 
 ## Moeilijkheden?
-De grootste moeilijkheid die ik had was het progressive enhancment deel. Ik had namelijk nog nooit met socket.io gewerkt en een bericht sturen van de client-side en dan naar de server-side en weer naar een andere client-side was verrasend makkelijk. Alleen toen kwam het probleem, wat als iemand zijn javascript heeft uitstaan?
+De grootste moeilijkheid die ik had was het progressive enhancment deel. Een bericht sturen van de client-side en dan naar de server-side en weer naar een andere client-side was verrasend makkelijk. Alleen toen kwam het probleem, wat als iemand zijn javascript heeft uitstaan? De client-side naar server-side sla je dan over, dit was alleen heel lastig.
 
-Zoals je hierboven kan zien moet ik dan van de server-side iets naar de client-side sturen. Daarover is op het internet echt bijna niks te lezen, dus hier moest ik zelf wat op bedenken. Ik ben toen op de oplossing gekomen dat ik een kopie aanmaak van het io object in de backend als iemand met javascript iets met socket.io doet. (Het io object kan je onder andere de emit functie op callen om een bericht te versturen). Zodra de gebruiker zonder javascript dan een bericht verstuurt call ik een functie die de kopie van dat io object gebruikt om het bericht te versturen. 
+Ik moest het bericht dus direct van de server-side naar de client-side sturen. Daarover is op het internet echt bijna niks te lezen, dus hier moest ik zelf wat op bedenken. Ik ben toen op de oplossing gekomen dat ik een kopie aanmaak van het io object in de backend als iemand met javascript iets met socket.io doet. (Het io object kan je onder andere de emit functie op callen om een bericht te versturen). Zodra de gebruiker zonder javascript dan een bericht verstuurt call ik een functie die de kopie van dat io object gebruikt om het bericht te versturen. 
 
-Dit werkte en zorgde ervoor dat als jij je javascript uitzet de andere gebruiker daar niks van merkt. Het enige verschil als je je javascript uit hebt staan is dat jij zelf elke keer moet refreshen om te kijken of je een bericht hebt binnengekregen. Als er geen copy van het io object bestaat wordt het bericht gewoon aan de database toegevoegd.
+Dit werkte en zorgde ervoor dat als jij je javascript uitzet de andere gebruiker daar niks van merkt. Het enige verschil als je je javascript uit hebt staan is dat jij zelf elke keer moet refreshen om te kijken of je een bericht hebt binnengekregen.
 
 ## Wat heb ik niet gemaakt, maar had ik kunnen doen met meer tijd/skills?
 * Encryption<br>

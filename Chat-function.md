@@ -32,7 +32,7 @@ Zodra je naar de chatself pagina gaat join je een socket.io room. De key daarvan
 
 ### Chat bericht sturen
 #### Wat is chat bericht sturen?
-Chat bericht sturen is het sturen van een bericht naar de andere persoon en het opslaan in de backend. Bij mij was dit het lastigste wat ik moest doen aangezien het met en zonder javascript net anders gaat.
+Bij deze stap stuur je een bericht naar de andere persoon en sla je het op in de database. Bij mij was dit het lastigste wat ik moest doen aangezien het met en zonder javascript net anders gaat.
 
 #### Backend
 Als je javascript uit staat stuurt hij je naar de chat/chatMessageReceived/user.id pagina. Die stuurt dan een functie naar de socket.io om het bericht aan de database toe te voegen en het bericht naar de client-side te sturen in de room die je je eerder aan had toegevoegd. Hierdoor hoeft de andere gebruiker niet te herladen om het bericht te zien. Daarna wordt je weer teruggestuurd naar de chat self pagina.

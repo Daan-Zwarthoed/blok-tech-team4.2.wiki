@@ -21,4 +21,4 @@
 
 ## Iedereen
 * Een stukje schrijven over wat je zelf hebt gedaan
-* Je bronnne APA erin zetten
+* Je bronnneN APA erin zetten

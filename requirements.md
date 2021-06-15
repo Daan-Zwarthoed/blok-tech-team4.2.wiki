@@ -1,4 +1,5 @@
 ## Requirements
+Dit zijn de requirements om de job stories uit te voeren.
 1. Er moet een inlog/registreer feature zijn met een aanpasbaar profiel.
 2. Er moet een like/dislike feature zijn.
 3. De like/dislike feature moet bijhouden welke gebruikers al zijn geliked/disliked en deze niét nog eens tonen.

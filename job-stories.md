@@ -5,4 +5,4 @@
 4. Als ik iemand heb geliked, wil ik deze gebruiker ergens terug kunnen vinden, zodat ik contact met hem kan zoeken.
 5. Als ik een gebruiker heb geliked, wil ik het profiel van deze gebruiker kunnen bekijken, zodat ik een beter idee krijg van wat voor soort speler het is.
 
-Deze job stories zijn gebaseerd op de features die wij voor onze app uit zullen werken, namlijk registreren/profiel bewerken, filteren, liken en chatten. Uiteindelijk zullen deze dus allemaal in de app verwerkt worden.
+Deze job stories zijn gebaseerd op de features die wij voor onze app uit zullen werken, namelijk registreren/profiel bewerken, filteren, liken en chatten. Uiteindelijk zullen deze dus allemaal in de app verwerkt worden.

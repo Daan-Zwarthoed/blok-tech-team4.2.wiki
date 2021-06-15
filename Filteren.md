@@ -15,6 +15,6 @@ Op het tweede scherm kun je kiezen welke playstyle en playtime de match moet heb
 ![Screenshot filteren](https://raw.githubusercontent.com/MaylinnK/Project-Tech/main/img/filter.PNG)
  
 ### Backend
-De link in de eerste route geeft de naam van het spel mee aan de filter pagina. Deze wordt vervolgens in een input gezet met een display: none waar ik de waarde uit kan halen. 
+De link in de eerste route geeft de naam van het spel mee aan de filter pagina. Deze wordt daar vervolgens in een input gezet met een display: none waar hij de waarde uit kan halen. 
 Met deze waarde filtert hij de game collectie op het juiste spel. Hieruit kan hij de username van de gebruikers ophalen die het spel geliked hebben. Vervolgens filtert hij de user collectie op deze usernames en kiest hij 1 random gebruiker uit die in beeld komt als match.
 

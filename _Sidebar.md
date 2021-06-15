@@ -23,6 +23,7 @@
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 
 ## Maylinn
+* [Filteren](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Filteren)
 
 ## Milan
 

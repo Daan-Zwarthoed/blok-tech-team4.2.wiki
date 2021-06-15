@@ -24,6 +24,9 @@
 
 ## Maylinn
 * [Filteren](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Filteren)
+* [Concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept)
+* [Job stories](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/job-stories)
+* [Requirements](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirements)
 
 ## Milan
 

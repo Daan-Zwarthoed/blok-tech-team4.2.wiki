@@ -1,4 +1,6 @@
 # MVC model
+**Author: Milan**
+
 > #1 - Build and structure your node.js application (MVC Model)
 > Work on the 'architecture' of your application. In node.js applications we often use the MVC model (model, view, controller). You can for example split up your route logic into seperate modules.
 

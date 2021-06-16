@@ -1,2 +1,2 @@
 # Design
-![Stijlpagina]("images/Stijlpagina.jpeg")
+![Stijlpagina](images/Stijlpagina.jpg)

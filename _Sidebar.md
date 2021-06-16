@@ -31,6 +31,7 @@
 * [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
 * [Linter](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter)
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
+* [MVC Model](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/mvc)
 
 ## Akshay
 

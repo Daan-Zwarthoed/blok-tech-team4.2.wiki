@@ -107,6 +107,9 @@ const loginUser = passport.authenticate('local', {
 module.exports = { getLogin, getLogout, loginUser };
 ```
 
+## Conclusie
+Het MVC is een erg krachtig model. Het helpt niet alleen om een goede structuur in je project te krijgen, maar ook zorgt het voor leesbare code en bestanden die vaak niet langer dan 200 regels zijn. Zo heb je ook de mogelijkheid om makkelijker te debuggen.
+
 ### Bronnen
 MVC Framework - Introduction - Tutorialspoint. (z.d.). Tutorialspoint. Geraadpleegd op 16 juni 2021, van https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm
 MVC model. (z.d.). [Illustratie]. Wikipedia. https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/1200px-MVC-Process.svg.png

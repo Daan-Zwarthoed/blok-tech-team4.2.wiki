@@ -1,7 +1,7 @@
 ## Documentatie taakverdeling
 Hieronder staat de taakverdeling die we hebben gemaakt voor de wiki. Iedereen documenteert zijn eigen Feature, Topic en zal ongeveer drie algemene pagina's invullen. Deze hebben betrekking op hun rol in het project. 
 
-__(v.b. Milan doet MVC dus hij zal coding standards doen.)__ 
+*(v.b. Milan doet MVC dus hij zal coding standards doen.)*
 
 ## Akshay
 * [Design](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
@@ -26,5 +26,5 @@ __(v.b. Milan doet MVC dus hij zal coding standards doen.)__
 
 ## Iedereen
 * Schrijf een stukje documentatie over de bovenstaande concepten die bij jouw naam staan.
-* Een stukje schrijven over jouw eigen feature (zie [taakverdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling) voor meer info).
+* Een stukje schrijven over jouw eigen feature ([zie taakverdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling) voor meer info).
 * Je bronnnen APA-stijl onderin op de pagina zetten.

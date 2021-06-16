@@ -1,3 +1,13 @@
+## Documentatie taakverdeling
+Hieronder staat de taakverdeling die we hebben gemaakt voor de wiki. Iedereen documenteert zijn eigen Feature, Topic en zal ongeveer drie algemene pagina's invullen. Deze hebben betrekking op hun rol in het project. 
+
+__(v.b. Milan doet MVC dus hij zal coding standards doen.)__ 
+
+## Akshay
+* [Design](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
+* [Interface](https://github.com/Daan-Zwarthoed/Bblok-tech-team4.2/wiki/interface)
+* [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
+
 ## Daan
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
@@ -14,11 +24,7 @@
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 * [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linters)
 
-## Akshay
-* [Design](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
-* [Interface](https://github.com/Daan-Zwarthoed/Bblok-tech-team4.2/wiki/interface)
-* [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
-
 ## Iedereen
-* Een stukje schrijven over wat je zelf hebt gedaan
-* Je bronnneN APA erin zetten
+* Schrijf een stukje documentatie over de bovenstaande concepten die bij jouw naam staan.
+* Een stukje schrijven over jouw eigen feature (zie [taakverdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling) voor meer info).
+* Je bronnnen APA-stijl onderin op de pagina zetten.

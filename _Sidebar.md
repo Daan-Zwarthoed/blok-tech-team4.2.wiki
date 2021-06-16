@@ -39,6 +39,9 @@
 * [User authentication](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/auth)
 
 ## Akshay
+* [Design & Interface](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
+* [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/buildtools)
+* [Header en footer](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/header-footer)
 
 ## Meta
 * [Resources Overall](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/resources)

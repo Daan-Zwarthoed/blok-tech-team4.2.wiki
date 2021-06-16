@@ -58,11 +58,7 @@
 | No-console  | Is off zodat we waardes kunnen console loggen waar nodig is. |
 | Eqeqeq | Is off zodat we waardes (zoals een ObjectId) gelijk kunnen stellen aan een string.              |
 | Default-case | Is off zodat we bij een switch statement niet per se een default waarde moeten meegeven.               |
-| No-plusplus   | Is bij for loopjes uitgeschakeld zodat we gewoon 
-```Javascript 
-let i = 0; i < arr.length; i++ 
-``` 
-kunnen doen. |
+| No-plusplus   | Is bij for loopjes uitgeschakeld zodat we gewoon ``` let i = 0; i < arr.length; i++ ``` kunnen doen. |
 
 ## Vergelijking Linters
 

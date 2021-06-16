@@ -50,8 +50,7 @@ Build: Wanneer we iets bouwen, compiled het van een scss bestand naar een css be
 Watch: Hier scant het naar elke kleine verandering in de code en slaat deze dan weer op. 
 
 
-
-
+## Bronnen
 
 SCSS File Extension - What is an .scss file and how do I open it? (2021, 11 januari). Fileinfo.Com. https://fileinfo.com/extension/scss
 

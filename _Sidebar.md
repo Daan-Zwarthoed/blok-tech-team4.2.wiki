@@ -6,15 +6,18 @@
 
 ## Configuration
 * [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
-* [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linters)
+* [Linter](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter)
 * [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
+
+## Server-side
+* [Database structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/database)
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 
 ## Who did what?
-* [Taak verdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling)
-* [Taak verdeling documentatie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/documentatie-taakverdeling)
+* [Taakverdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling)
+* [Taakverdeling documentatie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/documentatie-taakverdeling)
 
 ## Daan
 * [Chat functie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Chat-function)
@@ -28,6 +31,12 @@
 * [Requirements](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirements)
 
 ## Milan
+* [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
+* [Linter](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter)
+* [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
+* [MVC Model](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/mvc)
+* [Hashing Passwords](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/hashing)
+* [User authentication](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/auth)
 
 ## Akshay
 

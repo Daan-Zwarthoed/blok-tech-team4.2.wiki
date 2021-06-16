@@ -16,4 +16,4 @@ Hieronder staat de taakverdeling die we op het begin hebben gemaakt. Dit heeft b
 * Inloggen en registreren.
 * Profiel aanmaken en updaten.
 * MongoDB aanmaken en database structuur.
-* Zorgen dat alles via het MVC model gaat.
+* Zorgt ervoor dat alles via het MVC model gaat.

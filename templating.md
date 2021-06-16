@@ -14,14 +14,14 @@
 ### Wat vonden we ervan?
 | Teamlid | Comment |
 | ------- |:------------------ |
-| Akshay  | Wel toegangkelijk, makkelijk te leren, niet al te complex, omdat het veel op HTML lijkt. Als je het eenmaal door hebt gaat het best wel vloeiend — “het balletje begint dan wel te rollen”.          |
+| Akshay  | Wel toegankelijk, makkelijk te leren, niet al te complex, omdat het veel op HTML lijkt. Als je het eenmaal door hebt gaat het best wel vloeiend — “het balletje begint dan wel te rollen”.          |
 | Daan    | Pug is een vrij aparte templating engine. De syntax is vrij verwarrend en niet makkelijk om te gebruiken.               |
 | Maylinn | EJS was best makkelijk om te leren. Het lijkt op een combinatie van HTML en Javascript. Het komt daardoor best vertrouwd over.               |
 | Milan   | Nunjucks was super simpel om te gebruiken. De syntax leek erg op HTML. Er was veel documentatie geschreven door de developers: Mozilla.          |
 
 
 ## Vergelijking
-Er is wat onderzoek gedaan naar verschillende templating engines. Hier heb ik vooral gekeken naar de **syntax** en **documentatie**. Dit komt, omdat ik niet opgescheept wil zitten met een probleem waarvan ik niet weet of ik het wel kan oplossen. Of dat de documentatie niet in orde is en dat ik daarom mijn feature niet kan maken. Ik heb uiteindelijk vier templating engines vergeleken namelijk:
+Er is wat onderzoek gedaan naar verschillende templating engines. Hier hebben we vooral gekeken naar de **syntax** en **documentatie**. Dit komt, omdat we niet opgescheept wille zitten met een probleem waarvan we niet weten of we het wel kunnen oplossen. Of dat de documentatie niet in orde is en dat we daarom onze features niet kunnen maken. We hebben uiteindelijk vier templating engines vergeleken namelijk:
 
 ### EJS
 **Voordelen**
@@ -64,10 +64,10 @@ Er is wat onderzoek gedaan naar verschillende templating engines. Hier heb ik vo
 - Nunjucks is een van de minder populaire templating engines met 1.189.534 wekelijkse downloads.
 
 ### Keuze
-Hoewel Nunjucks de minst populaire templating engine was, hebben we er toch voor gekozen, want we vonden de syntax ontzettend fijn en logisch. Het leek erg veel op gewone HTML, waardoor het ook wel vertrouwd aan voelt. Wat ik een stuk minder had bij pug, maar ook bij EJS want daar was het declareren de variabelen niet helemaal duidelijk voor ons. Verder had Nunjucks het meeste (eigen) documentatie van de templating engines en was het ontzettend makkelijk om op te zetten. En twee teamleden gebruikte al Nunjucks, dus de helft van ons team was al bekend hiermee.
+Hoewel Nunjucks de minst populaire templating engine was, hebben we er toch voor gekozen, want we vonden de syntax ontzettend fijn en logisch. Het leek erg veel op gewone HTML, waardoor het ook wel vertrouwd aan voelt. Wat een stuk minder was bij pug, maar ook bij EJS want daar was het declareren de variabelen niet helemaal duidelijk voor ons. Verder had Nunjucks het meeste (eigen) documentatie van de templating engines en was het ontzettend makkelijk om op te zetten. En twee teamleden gebruikte al Nunjucks, dus de helft van ons team was al bekend hiermee.
 
 ### Nunjucks syntax
-Om een beeld te krijgen van de syntax van Nunjucks heb ik hier een voorbeeld van een lijstje met aanbevolen gebruikers. Het gebruikt een ```if``` en ```for``` loopje.
+Om een beeld te krijgen van de syntax van Nunjucks hebben we hier een voorbeeld van een lijstje met aanbevolen gebruikers. Het gebruikt een ```if``` en ```for``` loopje.
 ```html
 <!-- Recommended users -->
   {% if recommendedUsers.length > 0 %}

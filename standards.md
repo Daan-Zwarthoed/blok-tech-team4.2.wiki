@@ -12,7 +12,7 @@ Omdat we in teamverband werken, is het noodzakelijk dat iedereen elkaars code be
 
 1. We gebruiken ES6 syntax.
 2. We volgen allemaal dezelfde file opbouw: variabelen > functies > exports.
-3. We commenten wat een functies doet/inhoud.
+3. We commenten wat een functie doet/inhoud.
 4. We verwijderen onze console.logs wanneer ze niet meer van pas komen.
 5. We verwijderen dead code.
 6. We gebruiken zo min mogelijk var.

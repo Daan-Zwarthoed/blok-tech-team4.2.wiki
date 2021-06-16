@@ -20,8 +20,9 @@ Hieronder staat de taakverdeling die we hebben gemaakt voor de wiki. Iedereen do
 
 ## Milan
 * [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
+* [Database structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/database)
+* [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter)
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
-* [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linters)
 
 ## Iedereen
 * Schrijf een stukje documentatie over de bovenstaande concepten die bij jouw naam staan.

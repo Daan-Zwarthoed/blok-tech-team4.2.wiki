@@ -41,7 +41,7 @@ In de src folder hebben we zes subfolders:
 
 ### File structure
 ```bash
-├── src
+└── src
     ├── controllers
     │   ├── ChatController.js
     │   └── ProfileController.js

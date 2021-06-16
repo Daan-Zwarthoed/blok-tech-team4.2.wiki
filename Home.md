@@ -27,3 +27,10 @@
 👋 Welkom bij de documentatie over het project tech teamgedeelte. Hier zijn alle onderdelen van project tech, backend te vinden. Je kan navigeren via de zijbalk hiernaast — of je kan beginnen met het eerste onderdeel: [het concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept).
 
 Happy Reading!
+
+## Contributors
+
+- [Akshay Kumar](https://github.com/akshay197)
+- [Daan Zwarthoed](https://github.com/Daan-Zwarthoed)
+- [Maylinn Kwakman](https://github.com/maylinnk)
+- [Milan Steman](https://github.com/MilanSteman)

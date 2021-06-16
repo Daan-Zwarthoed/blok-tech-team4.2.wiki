@@ -13,8 +13,8 @@
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 
 ## Who did what?
-* [Taak verdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling)
-* [Taak verdeling documentatie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/documentatie-taakverdeling)
+* [Taakverdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling)
+* [Taakverdeling documentatie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/documentatie-taakverdeling)
 
 ## Daan
 * [Chat functie](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Chat-function)

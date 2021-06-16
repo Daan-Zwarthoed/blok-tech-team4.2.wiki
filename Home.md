@@ -1,6 +1,6 @@
 <br>
 <p align="center">
-<img src="static/public/images/logo.png" alt="logo" width="400px"/>
+<img src="images/logo.png" alt="logo" width="400px"/>
   <br><br>
   <i>Game match is a matching app that lets you connect with other players from around the world.
     <br>Match with players based on your games, playstyle and playtime.</i>

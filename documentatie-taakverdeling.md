@@ -4,8 +4,7 @@ Hieronder staat de taakverdeling die we hebben gemaakt voor de wiki. Iedereen do
 *(v.b. Milan doet MVC dus hij zal coding standards doen.)*
 
 ## Akshay
-* [Design](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
-* [Interface](https://github.com/Daan-Zwarthoed/Bblok-tech-team4.2/wiki/interface)
+* [Design & Interface](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
 * [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
 
 ## Daan

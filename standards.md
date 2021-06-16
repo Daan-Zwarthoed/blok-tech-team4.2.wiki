@@ -17,7 +17,7 @@ Omdat we in teamverband werken, is het noodzakelijk dat iedereen elkaars code be
 5. We verwijderen dead code.
 6. We gebruiken zo min mogelijk var.
 7. We formatteren altijd onze code.
-8. We gebruiken in onze javascript single quotation marks en in onze template engine double quotation marks.
+8. We gebruiken single quotation marks.
 9. Controllers en Models beginnen met een hoofdletter. Verder gebruiken we de camelCase methode voor het benoemen van variabelen.
 
 Mocht één van deze standards niet gebruikt worden, dan proberen we dit te corrigeren door middel van het reviewen (van bijv. een pr) en laten we dit weten. We hebben ook een linter geïnstalleerd. Daar kan je [hier](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter) meer over te weten komen.

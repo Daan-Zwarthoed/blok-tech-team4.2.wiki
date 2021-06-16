@@ -10,6 +10,9 @@
 * [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
+
+## Server-side
+* [Database structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/database)
 * [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 
 ## Who did what?

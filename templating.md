@@ -14,7 +14,7 @@
 ### Wat vonden we ervan?
 | Teamlid | Comment |
 | ------- |:------------------ |
-| Akshay  | Wel toegangkelijk, makkelijk te leren, niet al te complex, omdat het veel op HTML lijkt. Als je het eenmaal door hebt gaat het best wel vloeiend — “het balletje begint dan wel te rollen”.          |
+| Akshay  | Wel toegankelijk, makkelijk te leren, niet al te complex, omdat het veel op HTML lijkt. Als je het eenmaal door hebt gaat het best wel vloeiend — “het balletje begint dan wel te rollen”.          |
 | Daan    | Pug is een vrij aparte templating engine. De syntax is vrij verwarrend en niet makkelijk om te gebruiken.               |
 | Maylinn | EJS was best makkelijk om te leren. Het lijkt op een combinatie van HTML en Javascript. Het komt daardoor best vertrouwd over.               |
 | Milan   | Nunjucks was super simpel om te gebruiken. De syntax leek erg op HTML. Er was veel documentatie geschreven door de developers: Mozilla.          |

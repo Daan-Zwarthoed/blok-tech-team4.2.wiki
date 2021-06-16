@@ -1,0 +1,1 @@
+![Stijlpagina]("images/Stijlpagina.jpg")

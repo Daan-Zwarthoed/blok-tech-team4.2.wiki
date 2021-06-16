@@ -1,7 +1,7 @@
 # Templating Engine
 **Author: Milan**
 
-Een templating engine is software ontworpen om templates te combineren met een datamodel. Om zo pagina's te creëeren die door en door de website hetzelfde er uitzien [_Holligan (2019)_](https://teamtreehouse.com/library/what-is-a-template-engine).
+> Een templating engine is software ontworpen om templates te combineren met een datamodel. Om zo pagina's te creëeren die door en door de website hetzelfde er uitzien [_Holligan (2019)_](https://teamtreehouse.com/library/what-is-a-template-engine).
 
 ## Wat heeft iedereen gebruikt?
 - Akshay: Nunjucks

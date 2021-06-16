@@ -6,7 +6,7 @@ Een van mijn topics (voor backend) is: *“#1 - Build and structure your node.js
 ## Coding standards
 
 > Anyone can write code that a computer can understand. Good programmers write code that humans can understand.
-> Martin Fowler - 2018 / https://twitter.com/martinfowler/status/1067179181140844544
+> [_Fowler (2018)_](https://twitter.com/martinfowler/status/1067179181140844544)
 
 Omdat we in teamverband werken, is het noodzakelijk dat iedereen elkaars code begrijpt. Soms kan het zelfs zo zijn features of components afhankelijk van andermans werk. Daarom hebben we een aantal coding standards opgesteld. Zo blijft code van iemand anders toch wel vertrouwd.
 
@@ -69,3 +69,6 @@ In de public folder hebben we ook een aantal subfolders:
 3. Images - voor statische afbeeldingen die we gebruiken
 4. Js - voor client-side javascript
 5. Scss - voor alle sass-bestanden (voor meer info: bekijk de [build tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/buildtools)).
+
+### Bronnen
+Martin Fowler. (2018). Twitter. https://twitter.com/martinfowler/status/1067179181140844544

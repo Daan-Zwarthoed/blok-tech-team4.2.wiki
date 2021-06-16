@@ -1,4 +1,27 @@
-> Game match is a matching app that lets you connect with other players from around the world. Match with players based on your games, playstyle and playtime.
+<br>
+<p align="center">
+<img src="static/public/images/logo.png" alt="logo" width="400px"/>
+  <br><br>
+  <i>Game match is a matching app that lets you connect with other players from around the world.
+    <br>Match with players based on your games, playstyle and playtime.</i>
+  <br>
+</p>
+<p align="center">
+  <a href="https://matching-app-games-team4-2.herokuapp.com/login"><strong>https://matching-app-games-team4-2.herokuapp.com/login</strong></a>
+  <br>
+</p>
+<br>
+<p align="center">
+    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/blob/main/LICENSE">
+        <img src="https://img.shields.io/badge/license-MIT-blue.svg"/>
+    </a>&nbsp;
+    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2">
+        <img src="https://img.shields.io/david/dev/Daan-Zwarthoed/blok-tech-team4.2"/>
+    </a>
+    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/issues">
+        <img src="https://img.shields.io/github/issues-closed/Daan-Zwarthoed/blok-tech-team4.2"/>
+    </a>&nbsp;
+</p>
 
 👋 Welkom bij de documentatie over het project tech teamgedeelte. Hier zijn alle onderdelen van project tech, backend te vinden. Je kan navigeren via de zijbalk hiernaast — of je kan beginnen met het eerste onderdeel: [het concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept).
 

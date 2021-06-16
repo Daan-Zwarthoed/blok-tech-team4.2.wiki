@@ -35,14 +35,14 @@ Sass is ook een preprocessor scripting language die wordt 'compiled' naar CSS. H
 | **Basic verschillen**| Helpt efficiënter CSS styling schrijven | Is een dynamische taal die wordt geschreven in Javascript |
 | **Features** | Stabiel, krachtig en makkelijk met CSS te combineren, lijkt op CSS, herbruikbaar | Een clean en georganiseerde Javascript code die ook her te gebruiken is |
 | **Errors** | Sass kan errors in de syntax detecteren | Less heeft uitgebreidere errormeldingen die laat zien waar en waarom de error heeft plaats gevonden |
-| **Functions** | Gebruiker kan eigen functies maken en benoemen met behulp van parameters | Gebruiker gebruikt Javascript om waardes en HTML elementen te manipuleren, heeft meerdere functies m.b.t. kleur |
+| **Functions** | User kan eigen functies maken en benoemen met behulp van parameters | User gebruikt Javascript om waardes en HTML elementen te manipuleren, heeft meerdere functies m.b.t. kleur |
 
 ### Conclusie
 Sass kan gemakkelijk en toegankelijk zijn voor gebruikers omdat ze hun eigen syntaxes kunnen kiezen. Less heeft weer als voordeel dat je als user met functions en mixins kan spelen in verschillende situaties. Beide hebben hun voordelen en nadelen dus kan de user zelf bepalen welke voor hem/haar het best is. 
 
 
 ## Sass VS Scss
-Het grootste verschil zit in de soort sytax die deze pre-processors gebruiken. Sass gebruikt geen curly braces({}) en semi-colons(;). Scss doet dit weer wel en lijkt daarom ook sprekend op css. Zo is deze ook niet iets toegankelijker.
+Het grootste verschil zit in de soort sytax die deze pre-processors gebruiken. Sass gebruikt geen curly braces({}) en semi-colons(;). Scss doet dit weer wel en lijkt daarom ook sprekend op css. Zo is deze ook niet iets toegankelijker. Ook hier kan de user zelf bepalen welke manier het beste is voor zichzelf.
 
 ## Build & Watch Sass
 Build: Wanneer we iets bouwen, compiled het van een scss bestand naar een css bestand.

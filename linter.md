@@ -3,6 +3,12 @@
 
 > Een linting tool helpt voor het 'scannen' op fouten in een stukje code. Dit geldt voor zowel programming errors, bugs, stylistic errors of suspicious constructs [_Guimarães (2020)_](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it). De linter zorgt ervoor dat je je tijd niet verdoet om 'stomme' foutjes op te lossen en regelt dat een project een coding standaard aanhoud [_Hartikainen (2015)_](https://www.sitepoint.com/comparison-javascript-linting-tools/).
 
+## TLDR
+<img src="images/eslintrc-multiple.gif" width="50%"/>
+<img src="images/eslintrc-preferconst.gif" width="50%"/>
+<img src="images/eslintrc-unusedvariable.gif" width="50%"/>
+<img src="images/eslintrc-whitespace.gif" width="50%"/>
+
 ## Vergelijking Linters
 Er zijn een aantal populaire linters. Om de geschikte voor ons team te kiezen heb ik ze vergeleken.
 

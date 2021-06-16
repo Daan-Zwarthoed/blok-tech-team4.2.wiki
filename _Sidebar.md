@@ -28,6 +28,9 @@
 * [Requirements](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/requirements)
 
 ## Milan
+* [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
+* [Linter](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter)
+* [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 
 ## Akshay
 

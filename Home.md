@@ -10,7 +10,7 @@
   <a href="https://matching-app-games-team4-2.herokuapp.com/login"><strong>https://matching-app-games-team4-2.herokuapp.com/login</strong></a>
   <br>
 </p>
-<br><br>
+<br>
 <p align="center">
     <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/blob/main/LICENSE">
         <img src="https://img.shields.io/badge/license-MIT-blue.svg"/>
@@ -22,6 +22,7 @@
         <img src="https://img.shields.io/github/issues-closed/Daan-Zwarthoed/blok-tech-team4.2"/>
     </a>&nbsp;
 </p>
+<br>
 
 👋 Welkom bij de documentatie over het project tech teamgedeelte. Hier zijn alle onderdelen van project tech, backend te vinden. Je kan navigeren via de zijbalk hiernaast — of je kan beginnen met het eerste onderdeel: [het concept](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/concept).
 

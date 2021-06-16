@@ -12,10 +12,13 @@
 | Milan   | Nunjucks          |
 
 ### Wat vonden we ervan?
-- Akshay: Wel toegangkelijk, makkelijk te leren, niet al te complex, omdat het veel op HTML lijkt. Als je het eenmaal door hebt gaat het best wel vloeiend — “het balletje begint dan wel te rollen”.
-- Daan: Pug is een vrij aparte templating engine. De syntax is vrij verwarrend en niet makkelijk om te gebruiken.
-- Maylinn: EJS was best makkelijk om te leren. Het lijkt op een combinatie van HTML en Javascript. Het komt daardoor best vertrouwd over.
-- Milan: Nunjucks was super simpel om te gebruiken. De syntax leek erg op HTML. Er was veel documentatie geschreven door de developers: Mozilla.
+| Teamlid | Comment |
+| ------- |------------------ |
+| Akshay  | Wel toegangkelijk, makkelijk te leren, niet al te complex, omdat het veel op HTML lijkt. Als je het eenmaal door hebt gaat het best wel vloeiend — “het balletje begint dan wel te rollen”.          |
+| Daan    | Pug is een vrij aparte templating engine. De syntax is vrij verwarrend en niet makkelijk om te gebruiken.               |
+| Maylinn | EJS was best makkelijk om te leren. Het lijkt op een combinatie van HTML en Javascript. Het komt daardoor best vertrouwd over.               |
+| Milan   | Nunjucks was super simpel om te gebruiken. De syntax leek erg op HTML. Er was veel documentatie geschreven door de developers: Mozilla.          |
+
 
 ## Vergelijking
 Er is wat onderzoek gedaan naar verschillende templating engines. Hier heb ik vooral gekeken naar de **syntax** en **documentatie**. Dit komt, omdat ik niet opgescheept wil zitten met een probleem waarvan ik niet weet of ik het wel kan oplossen. Of dat de documentatie niet in orde is en dat ik daarom mijn feature niet kan maken. Ik heb uiteindelijk vier templating engines vergeleken namelijk:

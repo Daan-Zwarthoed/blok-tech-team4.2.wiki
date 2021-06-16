@@ -18,8 +18,8 @@
     <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/issues">
         <img src="https://img.shields.io/github/issues-closed/Daan-Zwarthoed/blok-tech-team4.2"/>
     </a>&nbsp;
-    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2">
-        <img src="https://img.shields.io/david/dev/Daan-Zwarthoed/blok-tech-team4.2"/>
+    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/pulls">
+        <img src="https://img.shields.io/github/issues-pr-closed/Daan-Zwarthoed/blok-tech-team4.2"/>
     </a>
 </p>
 <br>

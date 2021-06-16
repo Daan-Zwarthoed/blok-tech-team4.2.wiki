@@ -54,7 +54,7 @@
 }
 ```
 | Rules | Uitleg |
-| ------- |------------------ |
+| ------- |:------------------ |
 | No-console  | Is off zodat we waardes kunnen console loggen waar nodig is. |
 | Eqeqeq | Is off zodat we waardes (zoals een ObjectId) gelijk kunnen stellen aan een string.              |
 | Default-case | Is off zodat we bij een switch statement niet per se een default waarde moeten meegeven.               |

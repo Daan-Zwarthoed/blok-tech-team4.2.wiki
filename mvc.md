@@ -1,4 +1,6 @@
 # MVC model
+>#1 - Build and structure your node.js application (MVC Model)
+
 Tijdens de mondelingen voor project tech en backend development kreeg ik al wat positieve feedback op het gebruiken van een router. Dit kon zelfs nog uitgebreider door het MVC model op te zetten. Dit leek mij een leuke uitdaging — en was toevallig ook één van de topics voor backend.
 
 ## MVC explained

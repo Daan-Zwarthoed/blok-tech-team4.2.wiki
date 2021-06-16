@@ -10,7 +10,7 @@
   <a href="https://matching-app-games-team4-2.herokuapp.com/login"><strong>https://matching-app-games-team4-2.herokuapp.com/login</strong></a>
   <br>
 </p>
-<br>
+<br><br>
 <p align="center">
     <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/blob/main/LICENSE">
         <img src="https://img.shields.io/badge/license-MIT-blue.svg"/>

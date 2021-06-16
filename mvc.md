@@ -108,7 +108,7 @@ module.exports = { getLogin, getLogout, loginUser };
 ```
 
 ## Conclusie
-Het MVC is een erg krachtig model. Het helpt niet alleen om een goede structuur in je project te krijgen, maar ook zorgt het voor leesbare code en bestanden die vaak niet langer dan 200 regels zijn. Zo heb je ook de mogelijkheid om makkelijker te debuggen.
+Het MVC is een erg krachtig model. Het helpt niet alleen om een goede structuur in je project te krijgen, maar ook zorgt het voor leesbare code en bestanden die vaak niet langer dan 200 regels zijn. Zo heb je ook de mogelijkheid om makkelijker te debuggen. Dit is heel handig voor in een teamproject, wanneer je soms wel is afhankelijk bent van andermans code.
 
 ### Bronnen
 MVC Framework - Introduction - Tutorialspoint. (z.d.). Tutorialspoint. Geraadpleegd op 16 juni 2021, van https://www.tutorialspoint.com/mvc_framework/mvc_framework_introduction.htm

@@ -44,7 +44,7 @@ Voor de models maak ik gebruik van mongoose. Mongoose laat me een schema creëer
 const mongoose = require('mongoose');
 
 const UserSchema = mongoose.Schema({
-    // Properties go here
+    // User properties go here
 });
 
 const User = mongoose.model('User', UserSchema);
@@ -77,8 +77,10 @@ Hier zien we een voorbeeld van de login route. Wanneer de gebruiker naar /login 
 * Server.js
 */
 const express = require('express');
-const homeRoutes = require('./src/routes/homeRoutes.js');
 const app = express();
+
+const homeRoutes = require('./src/routes/homeRoutes.js');
+
 app.use('/', homeRoutes);
 
 ```

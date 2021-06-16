@@ -1,5 +1,6 @@
 # MVC model
->#1 - Build and structure your node.js application (MVC Model)
+> #1 - Build and structure your node.js application (MVC Model)
+> Work on the 'architecture' of your application. In node.js applications we often use the MVC model (model, view, controller). You can for example split up your route logic into seperate modules.
 
 Tijdens de mondelingen voor project tech en backend development kreeg ik al wat positieve feedback op het gebruiken van een router. Dit kon zelfs nog uitgebreider door het MVC model op te zetten. Dit leek mij een leuke uitdaging — en was toevallig ook één van de topics voor backend.
 
@@ -37,6 +38,26 @@ In de src folder hebben we zes subfolders:
 4. Routes - voor de routes
 5. Tools - voor reusable components
 6. Views - voor de views (templating engine)
+
+### File structure
+```bash
+├── src
+    ├── controllers
+    │   ├── ChatController.js
+    │   └── ProfileController.js
+    ├── models
+    │   ├── Conversation.js
+    │   └── User.js
+    ├── routes
+    │   ├── chatRoutes.js
+    │   └── profileRoutes.js
+    └── views
+        └── pages
+            ├── chat.njk
+            └── profile.njk
+```
+
+Zoals we in de file structure kunnen zien, gebruiken we voor elke feature een nieuwe controller, route, view, etc. Zo kan iedereen makkelijk aan zijn eigen component werken, terwijl alles wel mooi in een geheel vormt uiteindelijk.
 
 ### Models
 Voor de models maak ik gebruik van mongoose. Mongoose laat me een schema creëeren. Zo definiëren we hoe een bepaald object er in de database uit moet zien. Een voorbeeld:

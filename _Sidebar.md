@@ -6,7 +6,7 @@
 * [Design](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/design)
 
 ## Configuration
-* [Coding standards and file system](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/coding-standards-and-file-system)
+* [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
 * [Linters](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linters)
 * [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)

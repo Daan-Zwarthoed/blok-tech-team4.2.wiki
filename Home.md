@@ -15,12 +15,12 @@
     <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/blob/main/LICENSE">
         <img src="https://img.shields.io/badge/license-MIT-blue.svg"/>
     </a>&nbsp;
-    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2">
-        <img src="https://img.shields.io/david/dev/Daan-Zwarthoed/blok-tech-team4.2"/>
-    </a>
     <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2/issues">
         <img src="https://img.shields.io/github/issues-closed/Daan-Zwarthoed/blok-tech-team4.2"/>
     </a>&nbsp;
+    <a href="https://github.com/Daan-Zwarthoed/blok-tech-team4.2">
+        <img src="https://img.shields.io/david/dev/Daan-Zwarthoed/blok-tech-team4.2"/>
+    </a>
 </p>
 <br>
 

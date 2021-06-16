@@ -88,3 +88,6 @@ Als iemand niet ingelogt is en home wilt bereiken, dan wordt hij teruggestuurd n
 
 ## Conclusie
 Passport is een super handige manier om snel loginverzoeken te verifiëren en hier sessies aan te koppelen. Het is zeer flexibel, je kan zelfs met bijvoorbeeld Twitter of Facebook inloggen op een andere applicatie.
+
+### Bronnen
+Documentation - Passportjs (z.d.). Passport. Geraadpleegd op 16 juni 2021, van http://www.passportjs.org/

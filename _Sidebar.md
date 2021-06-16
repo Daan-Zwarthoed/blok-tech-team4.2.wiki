@@ -11,7 +11,7 @@
 * [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
-* [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)s
+* [Templating engine](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/templating)
 
 ## Who did what?
 * [Taak verdeling](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Taakverdeling)

@@ -7,7 +7,7 @@
 ## Configuration
 * [Coding standards and folder structure](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/standards)
 * [Linter](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/linter)
-* [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/build)
+* [Build Tools](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/buildtools)
 * [Deployment](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/deployment)
 * [Git strategy](https://github.com/Daan-Zwarthoed/blok-tech-team4.2/wiki/Git-strategy)
 

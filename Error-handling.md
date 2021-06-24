@@ -92,3 +92,4 @@ De reden dat ik denk dat dit een verbetering zou zijn is omdat ik heb gelezen da
 * Error - JavaScript | MDN. (2021, 26 mei). Geraadpleegd op 24 juni 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error
 * What is the advantage of using try {} catch {} versus if {} else {}. (2009, 16 maart). Geraadpleegd op 24 juni 2021, van https://stackoverflow.com/questions/651619/what-is-the-advantage-of-using-try-catch-versus-if-else
 * freeCodeCamp.org. (2017, 2 juni). Try, catch, finally, throw - error handling in JavaScript [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=cFTFtuEQ-10
+* Statements after the catch block still got executed after an exception occured. Is that normal? (2014, 24 maart). Geraadpleegd op 24 juni 2021, van https://salesforce.stackexchange.com/questions/30794/statements-after-the-catch-block-still-got-executed-after-an-exception-occured
